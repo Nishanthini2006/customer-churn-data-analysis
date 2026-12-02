@@ -1,0 +1,16 @@
+CustomerID,TenureMonths,ContractType,SupportTickets,Churn,ContractPoints,TenurePoints,SupportTicketPoints,RiskScore,RiskBand,RecommendedAction
+CUST-1001,12,Month-to-Month,3,Yes,40,15,15,70,High,Priority human review; offer support and suitable plan options
+CUST-1002,24,One Year,1,No,10,5,5,20,Low,Standard service; maintain satisfaction and monitor
+CUST-1003,6,Month-to-Month,5,Yes,40,25,25,90,High,Priority human review; offer support and suitable plan options
+CUST-1004,36,Two Year,0,No,0,0,0,0,Low,Standard service; maintain satisfaction and monitor
+CUST-1005,8,Month-to-Month,4,Yes,40,15,15,70,High,Priority human review; offer support and suitable plan options
+CUST-1006,18,One Year,2,No,10,5,5,20,Low,Standard service; maintain satisfaction and monitor
+CUST-1007,3,Month-to-Month,6,Yes,40,25,25,90,High,Priority human review; offer support and suitable plan options
+CUST-1008,48,Two Year,1,No,0,0,5,5,Low,Standard service; maintain satisfaction and monitor
+CUST-1009,15,One Year,2,No,10,5,5,20,Low,Standard service; maintain satisfaction and monitor
+CUST-1010,4,Month-to-Month,4,Yes,40,25,15,80,High,Priority human review; offer support and suitable plan options
+CUST-1011,30,Two Year,0,No,0,0,0,0,Low,Standard service; maintain satisfaction and monitor
+CUST-1012,14,Month-to-Month,3,Yes,40,5,15,60,High,Priority human review; offer support and suitable plan options
+CUST-1013,22,One Year,1,No,10,5,5,20,Low,Standard service; maintain satisfaction and monitor
+CUST-1014,2,Month-to-Month,5,Yes,40,25,25,90,High,Priority human review; offer support and suitable plan options
+CUST-1015,40,Two Year,1,No,0,0,5,5,Low,Standard service; maintain satisfaction and monitor
